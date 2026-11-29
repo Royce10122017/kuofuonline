@@ -320,3 +320,13 @@ http://v941.itraining.tw/blogger/8F745C4C4E9748328C83858DE3D00547
 
 https://u.pcloud.link/publink/show?code=XZXYiJJZFVMhBbKgxMho8Dl9fFhnv8bv9XyV
 						115錄取集錦
+
+郭老師公職
+http:/v595.itraining.tw
+1. 三等刑事警察
+2. 四等一般行警察
+3. 四等一般消防警察(cultivating)
+4. 二技(cultivating)
+5. 升官等(cultivating)
+6. 警佐班(cultivating)
+7. 
