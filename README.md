@@ -321,6 +321,13 @@ http://v941.itraining.tw/blogger/8F745C4C4E9748328C83858DE3D00547
 https://u.pcloud.link/publink/show?code=XZXYiJJZFVMhBbKgxMho8Dl9fFhnv8bv9XyV
 						115錄取集錦
 
+115 郭富線上郭老師錄取成績: 三等資訊警察上榜7人(狀元一名) 高考資通安全 狀元一名 警大研究所 5 名 鐵路資訊事務員 1 名 
+https://www.kuoteacher.com.tw/2026/11/22/115-%e9%83%ad%e5%af%8c%e7%b7%9a%e4%b8%8a%e9%83%ad%e8%80%81%e5%b8%ab%e9%8c%84%e5%8f%96%e6%88%90%e7%b8%be-%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e4%b8%8a%e6%a6%9c7%e4%ba%ba%e7%8b%80/
+
+
+
+
+
 郭老師公職
 http:/v595.itraining.tw
 1. 三等刑事警察
@@ -329,4 +336,15 @@ http:/v595.itraining.tw
 4. 二技(cultivating)
 5. 升官等(cultivating)
 6. 警佐班(cultivating)
-7. 
+
+
+台灣港務航運管理
+1.	台灣港務 116 招考 郭老師公職備資訊管理 資訊工程 及航運管理 
+https://www.kuoteacher.com.tw/2026/11/07/%e5%8f%b0%e7%81%a3%e6%b8%af%e5%8b%99-116-%e6%8b%9b%e8%80%83-%e9%83%ad%e8%80%81%e5%b8%ab%e5%85%ac%e8%81%b7%e5%82%99%e8%b3%87%e8%a8%8a%e7%ae%a1%e7%90%86-%e8%b3%87%e8%a8%8a%e5%b7%a5%e7%a8%8b-%e5%8f%8a/
+
+2.	116港公司航運管理員級招生簡報[子元老師][郭富線上]郭富線上數位 
+https://youtu.be/8t2DfVX7q3c
+
+3.	https://www.youtube.com/playlist?list=PLFTCq6tL-gCp8yd_AiSJE9HsWgNPhL1Bn
+
+4.	
