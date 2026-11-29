@@ -310,7 +310,7 @@ https://www.kfpolicecram.com/115-%e8%ad%a6%e5%af%9f%e7%89%b9%e8%80%83%e5%85%a7%e
 我們同時有其他 進攻組合  雙進攻、三進攻  Line @kfdigitonline 
 https://www.kfpolicecram.com/%e9%99%b3%e7%8e%9f%e5%ac%9f-%e5%8f%83%e5%8a%a0%e9%83%ad%e5%af%8c%e7%b7%9a%e4%b8%8a-%e9%9b%99%e9%80%b2%e6%94%bb-%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e5%85%a7%e8%bb%8c%e4%b8%8a/%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e7%89%b9%e8%80%83/
 
-115 雙進攻又一成功案例 一舉狀元 恭喜 吳0樺
+115 雙進攻又一成功案例 一舉狀元 恭喜 吳秉樺
 
 https://www.facebook.com/share/p/1FYZc8mTDF/
 
@@ -320,6 +320,16 @@ http://v941.itraining.tw/blogger/8F745C4C4E9748328C83858DE3D00547
 
 https://u.pcloud.link/publink/show?code=XZXYiJJZFVMhBbKgxMho8Dl9fFhnv8bv9XyV
 						115錄取集錦
+
+115三等資訊警察外軌上榜心得  榜眼白傑文   
+
+ 請加 line 客服 加入後傳圖 方知加入
+ @kfdigitonline 
+四等的監所管理員，已任職三年，後來想想，人生不應該侷限在此，想著還年輕，所以在工作或事業上，想要在拚個三等看看
+
+https://www.kfpolicecram.com/%e6%a6%9c%e7%9c%bc115%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e5%a4%96%e8%bb%8c%e4%b8%8a%e6%a6%9c%e5%bf%83%e5%be%97-%e7%99%bd%e5%82%91%e6%96%87/%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e7%89%b9%e8%80%83/
+
+
 
 115 郭富線上郭老師錄取成績: 三等資訊警察上榜7人(狀元一名) 高考資通安全 狀元一名 警大研究所 5 名 鐵路資訊事務員 1 名 
 https://www.kuoteacher.com.tw/2026/11/22/115-%e9%83%ad%e5%af%8c%e7%b7%9a%e4%b8%8a%e9%83%ad%e8%80%81%e5%b8%ab%e9%8c%84%e5%8f%96%e6%88%90%e7%b8%be-%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e4%b8%8a%e6%a6%9c7%e4%ba%ba%e7%8b%80/
