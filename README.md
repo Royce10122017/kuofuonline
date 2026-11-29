@@ -351,6 +351,10 @@ https://kuofu.shop/114%e5%b9%b4%e5%ba%a6%e8%ad%a6%e5%a4%a7%e8%b3%87%e7%ae%a1%e6%
 113三等資訊外軌警察 探花上榜生 林士傑 對郭富的推薦，恭喜他，直接掛 2 線1了 ，很拚終得有成就 !!!
 https://www.kfpolicecram.com/%e9%83%ad%e5%af%8c%e7%b7%9a%e4%b8%8a%e6%95%b8%e4%bd%8d%e6%8e%a1%e8%a8%aa%e4%ba%86%f0%9f%8e%a4%e8%80%83%e5%8f%96-113%e5%b9%b4%e6%8e%a2%e8%8a%b1-%e3%80%8c-%e6%9e%97%e5%a3%ab%e5%82%91%e5%90%8c%e5%ad%b8/uncategorized/
 
+114警大資管所一般生 朱耕賢 中正大學 學員現身說法領取獎學金於郭富線上
+https://youtu.be/mvUJxaPwHsc
+114警大資管所錄取心得3正取2備取 雙進攻有效 三等資訊+警大資管所 | 郭富線上數位學習
+http://v941.itraining.tw/blogger/E665D1E6853B477C9B19BFC512D8D541
 
 
 
