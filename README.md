@@ -285,3 +285,38 @@ LINE: @kfdigitonline
 ⭐ Thanks for visiting KUO FU ONLINE!
 
 AI × Cybersecurity × Digital Forensics × Education
+
+Special Achievements
+115 三等資訊警察內軌  吳秉樺 狀元  
+115 三等資訊外軌     榜眼 白傑文
+115 高考資通安全     狀元 陳玟嬟
+113 三等資訊外軌     探花  林士傑
+
+歷屆榜單
+https://www.kfpolicecram.com/%e6%ad%b7%e5%b1%86%e6%a6%9c%e5%96%ae/
+
+郭富線上報名表單
+https://docs.google.com/forms/d/e/1FAIpQLSd7UDm8YYxRz7noFBlf-V97JlW_QL0X_B-3gvRzSszWjf3R1Q/viewform?usp=sf_link
+郭富 YouTube 
+https://www.youtube.com/channel/UCvto_GOUfv5tn55oTiWJRcA
+
+https://linkgoods.com/kuoteacher
+
+115 三等警察特考內外軌放榜，榜單來了 , 郭富內軌資管 6 名上榜;狀元在本班。  三等一般一個。共7個 
+https://www.kfpolicecram.com/115-%e8%ad%a6%e5%af%9f%e7%89%b9%e8%80%83%e5%85%a7%e5%a4%96%e8%bb%8c%e3%80%81%e5%9c%8b%e5%ae%89%e6%94%be%e6%a6%9c%ef%bc%8c%e6%a6%9c%e5%96%ae%e4%be%86%e4%ba%86/%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e7%89%b9%e8%80%83/
+
+陳玟嬟 參加郭富線上 雙進攻 三等資訊警察內軌上榜 及高考資通安全狀元
+115三等資訊警察+高考資通安全 115高考資通安全 狀元
+我們同時有其他 進攻組合  雙進攻、三進攻  Line @kfdigitonline 
+https://www.kfpolicecram.com/%e9%99%b3%e7%8e%9f%e5%ac%9f-%e5%8f%83%e5%8a%a0%e9%83%ad%e5%af%8c%e7%b7%9a%e4%b8%8a-%e9%9b%99%e9%80%b2%e6%94%bb-%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e5%85%a7%e8%bb%8c%e4%b8%8a/%e4%b8%89%e7%ad%89%e8%b3%87%e8%a8%8a%e8%ad%a6%e5%af%9f%e7%89%b9%e8%80%83/
+
+115 雙進攻又一成功案例 一舉狀元 恭喜 吳0樺
+
+https://www.facebook.com/share/p/1FYZc8mTDF/
+
+115 雙進攻又一成功案例 一舉狀元 恭喜 吳0樺 | 郭富線上數位學習
+ 
+http://v941.itraining.tw/blogger/8F745C4C4E9748328C83858DE3D00547
+
+https://u.pcloud.link/publink/show?code=XZXYiJJZFVMhBbKgxMho8Dl9fFhnv8bv9XyV
+						115錄取集錦
