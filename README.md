@@ -257,6 +257,12 @@ Professional IT Education & Public Examination Preparation
 📊 GitHub Statistics
 
 
+郭富線上背景與讀書方法
+
+https://bit.ly/4nsRHvI
+
+https://youtu.be/ogBiBCPV_m8
+
 
 
 
