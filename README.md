@@ -342,6 +342,10 @@ https://www.kfpolicecram.com/115-%e8%ad%a6%e5%a4%a7%e7%a0%94%e7%a9%b6%e6%89%80%e
 114警大資管所錄取心得   三正取  二備取
 https://kuofu.shop/114%e5%b9%b4%e5%ba%a6%e8%ad%a6%e5%a4%a7%e8%b3%87%e7%ae%a1%e6%89%80%e4%b8%8a%e6%a6%9c%e5%bf%83%e5%be%97%e9%9b%86%e9%8c%a6%ef%bd%9c%e5%ad%b8%e5%93%a1%e5%80%91%e7%9a%84%e7%9c%9f%e5%af%a6%e7%b6%93/
 
+113三等資訊外軌警察 探花上榜生 林士傑 對郭富的推薦，恭喜他，直接掛 2 線1了 ，很拚終得有成就 !!!
+https://www.kfpolicecram.com/%e9%83%ad%e5%af%8c%e7%b7%9a%e4%b8%8a%e6%95%b8%e4%bd%8d%e6%8e%a1%e8%a8%aa%e4%ba%86%f0%9f%8e%a4%e8%80%83%e5%8f%96-113%e5%b9%b4%e6%8e%a2%e8%8a%b1-%e3%80%8c-%e6%9e%97%e5%a3%ab%e5%82%91%e5%90%8c%e5%ad%b8/uncategorized/
+
+
 
 
 郭老師公職
