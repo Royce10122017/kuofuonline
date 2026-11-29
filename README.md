@@ -154,15 +154,37 @@ AI-assisted Knowledge Management
 
 三等資訊警察特考
 
+三等刑事警察特考
+
+四等一般行政警察
+
 調查局資訊科學組
 
 國安局資訊組
 
 高考三級資訊處理
 
+高考三級資通安全
+
+台灣港務資訊
+
+鐵路資訊
+
 數位鑑識與電腦犯罪偵查
 
+警政資訊管理與應用
+
 資訊安全與網路技術
+
+系統程式與ASSEMBLY
+
+計算機概論
+
+系統分析
+
+Database Design and Application
+
+網路安全與資訊倫理
 
 📚 Knowledge & Standards | 專業標準
 
